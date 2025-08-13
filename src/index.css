@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', 'DM Sans' , 'Deutschlander';
+}
+ 
+ 
+h1, h2, h3 {
+  font-family: 'Deutschlander', 'DM Sans';
+}
+ 
+@font-face {
+  font-family: 'Deutschlander';
+  src: url('/src/assets//fonts/Deutschlander.woff2') format('woff2'),
+       url('/src/assets//fonts/Deutschlander.woff') format('woff'),
+       url('/src/assets//fonts/Deutschlander.ttf') format('truetype'),
+       url('/src/assets//fonts/Deutschlander.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  * {
+    @apply m-0 p-0 box-border;
+  }
+  ul {
+    @apply list-none;
+  }
+  html, body {
+    @apply h-full;
+  }
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ 
+html {
+  @apply font-sans;
+}
+
